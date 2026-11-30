@@ -1,2 +1,3 @@
 ﻿date,code,name,trade_id,disclosure_reason,disclosure_window,institution_buy_rows,institution_buy_sum,institution_sell_within_buy_rows,qualifying_amount,gain_pct,qualifies,reason
-2026-11-27,688313,仕佳光子,100454012,有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券,one_day,1,147459810.87,,147459810.87,0.2000550000000001,True,institution_buy_sum_gt20m
+2026-11-30,603666,亿嘉和,100455024,非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券,multi_day,1,38201093.95,,38201093.95,0.06776399999999994,True,institution_buy_sum_gt20m
+2026-11-30,688195,腾景科技,100454914,有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券,one_day,1,88701778.65,,88701778.65,0.20001999999999986,True,institution_buy_sum_gt20m
