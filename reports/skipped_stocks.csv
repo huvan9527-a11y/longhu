@@ -1,28 +1,25 @@
 ﻿date,code,name,reason,stage
-2026-12-01,200725,京东方B,code_outside_scope,scope
-2026-12-01,300044,*ST赛为,code_outside_scope,scope
-2026-12-01,300047,天源迪科,code_outside_scope,scope
-2026-12-01,300127,银河磁体,code_outside_scope,scope
-2026-12-01,300556,丝路视觉,code_outside_scope,scope
-2026-12-01,300563,神宇股份,code_outside_scope,scope
-2026-12-01,300567,精测电子,code_outside_scope,scope
-2026-12-01,300695,兆丰股份,code_outside_scope,scope
-2026-12-01,300703,创源股份,code_outside_scope,scope
-2026-12-01,300925,法本信息,code_outside_scope,scope
-2026-12-01,300984,金沃股份,code_outside_scope,scope
-2026-12-01,301141,中科磁业,code_outside_scope,scope
-2026-12-01,301313,凡拓数创,code_outside_scope,scope
-2026-12-01,301575,艾芬达,code_outside_scope,scope
-2026-12-01,301697,贝特利,code_outside_scope,scope
-2026-12-01,600340,*ST华幸,ST security excluded,scope
-2026-12-01,600759,ST洲际,ST security excluded,scope
-2026-12-01,603272,*ST联翔,ST security excluded,scope
-2026-12-01,603378,*ST亚士,ST security excluded,scope
-2026-12-01,920025,凯达重工,code_outside_scope,scope
-2026-12-01,920061,西磁科技,code_outside_scope,scope
-2026-12-01,920067,华晟智能,code_outside_scope,scope
-2026-12-01,920092,汉鑫科技,code_outside_scope,scope
-2026-12-01,920196,南方乳业,code_outside_scope,scope
-2026-12-01,920309,菊乐股份,code_outside_scope,scope
-2026-12-01,920505,九菱科技,code_outside_scope,scope
-2026-12-01,920807,奔朗新材,code_outside_scope,scope
+2026-12-02,000056,*ST皇庭,ST security excluded,scope
+2026-12-02,000826,*ST启环,ST security excluded,scope
+2026-12-02,000892,ST欢瑞,ST security excluded,scope
+2026-12-02,002542,*ST中岩,ST security excluded,scope
+2026-12-02,200056,*ST皇庭B,code_outside_scope,scope
+2026-12-02,300047,天源迪科,code_outside_scope,scope
+2026-12-02,300270,中威电子,code_outside_scope,scope
+2026-12-02,300287,飞利信,code_outside_scope,scope
+2026-12-02,300366,创意信息,code_outside_scope,scope
+2026-12-02,300369,绿盟科技,code_outside_scope,scope
+2026-12-02,300541,先进数通,code_outside_scope,scope
+2026-12-02,300556,丝路视觉,code_outside_scope,scope
+2026-12-02,300663,ST科蓝,code_outside_scope,scope
+2026-12-02,300921,南凌科技,code_outside_scope,scope
+2026-12-02,301052,果麦文化,code_outside_scope,scope
+2026-12-02,301141,中科磁业,code_outside_scope,scope
+2026-12-02,301313,凡拓数创,code_outside_scope,scope
+2026-12-02,920025,凯达重工,code_outside_scope,scope
+2026-12-02,920067,华晟智能,code_outside_scope,scope
+2026-12-02,920092,汉鑫科技,code_outside_scope,scope
+2026-12-02,920196,南方乳业,code_outside_scope,scope
+2026-12-02,920309,菊乐股份,code_outside_scope,scope
+2026-12-02,920505,九菱科技,code_outside_scope,scope
+2026-12-02,920564,天润科技,code_outside_scope,scope

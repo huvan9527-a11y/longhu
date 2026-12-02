@@ -1,5 +1,1 @@
-﻿date,code,name,trade_id,disclosure_reason,disclosure_window,institution_buy_rows,institution_buy_sum,institution_sell_within_buy_rows,qualifying_amount,gain_pct,qualifies,reason
-2026-12-01,000823,超声电子,100455439,日涨幅偏离值达到7%的前5只证券,one_day,1,171055603.22,0.0,171055603.22,0.0998190000000001,True,single_institution_buy_gt20m_sell_zero
-2026-12-01,600186,莲花控股,100456047,非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券,multi_day,1,180549236.82,,180549236.82,0.06244099999999997,True,institution_buy_sum_gt20m
-2026-12-01,600259,中稀有色,100456051,非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券,multi_day,1,37922443.0,,37922443.0,0.10000000000000009,True,institution_buy_sum_gt20m
-2026-12-01,688592,司南导航,100456060,有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券,one_day,1,24622272.77,,24622272.77,0.19988699999999993,True,institution_buy_sum_gt20m
+﻿date,code,qualifying_amount
