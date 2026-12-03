@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-03",
+  "kind": "longhu",
+  "status": "provisional",
+  "count": 3,
+  "candidates": [
+    {
+      "date": "2026-12-03",
+      "code": "600356",
+      "name": "恒丰纸业",
+      "trade_id": "100458174",
+      "disclosure_reason": "非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券",
+      "disclosure_window": "multi_day",
+      "institution_buy_rows": "1",
+      "institution_buy_sum": "33998153.07",
+      "institution_sell_within_buy_rows": "",
+      "qualifying_amount": "33998153.07",
+      "gain_pct": "0.080851",
+      "qualifies": "True",
+      "reason": "institution_buy_sum_gt20m"
+    },
+    {
+      "date": "2026-12-03",
+      "code": "688027",
+      "name": "国盾量子",
+      "trade_id": "100458038",
+      "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
+      "disclosure_window": "multi_day",
+      "institution_buy_rows": "2",
+      "institution_buy_sum": "162205923.11",
+      "institution_sell_within_buy_rows": "",
+      "qualifying_amount": "162205923.11",
+      "gain_pct": "0.19998800000000005",
+      "qualifies": "True",
+      "reason": "institution_buy_sum_gt20m"
+    },
+    {
+      "date": "2026-12-03",
+      "code": "688826",
+      "name": "频准激光",
+      "trade_id": "100458036",
+      "disclosure_reason": "有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券",
+      "disclosure_window": "multi_day",
+      "institution_buy_rows": "1",
+      "institution_buy_sum": "250884860.61",
+      "institution_sell_within_buy_rows": "",
+      "qualifying_amount": "250884860.61",
+      "gain_pct": "0.1470609999999999",
+      "qualifies": "True",
+      "reason": "institution_buy_sum_gt20m"
+    }
+  ],
+  "note": "两次原始抓取稳定；异常证券已隔离，不代表全市场已完成发布。；当前披露内初筛，不代表全市场披露完成。",
+  "checked_at": "2026-12-03T18:43:39.534129+08:00",
+  "target_first_report": "17:00",
+  "phase": "update"
+}
