@@ -1,4 +1,2 @@
 ﻿date,code,name,trade_id,disclosure_reason,disclosure_window,institution_buy_rows,institution_buy_sum,institution_sell_within_buy_rows,qualifying_amount,gain_pct,qualifies,reason
-2026-12-03,600356,恒丰纸业,100458174,非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券,multi_day,1,33998153.07,,33998153.07,0.080851,True,institution_buy_sum_gt20m
-2026-12-03,688027,国盾量子,100458038,有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券,multi_day,2,162205923.11,,162205923.11,0.19998800000000005,True,institution_buy_sum_gt20m
-2026-12-03,688826,频准激光,100458036,有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券,multi_day,1,250884860.61,,250884860.61,0.1470609999999999,True,institution_buy_sum_gt20m
+2026-12-04,600895,张江高科,100459125,非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券,multi_day,1,277901851.38,,277901851.38,0.1001399999999999,True,institution_buy_sum_gt20m

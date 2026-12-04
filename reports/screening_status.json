@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-03",
-  "checked_at": "2026-12-03T21:18:37.999904+08:00",
+  "date": "2026-12-04",
+  "checked_at": "2026-12-05T01:28:10.920316+08:00",
   "status": "provisional",
   "price_source": "Eastmoney disclosure close and daily gain",
   "execution": "screening_only_no_orders",
-  "signals": 3,
-  "disclosure_groups": 63,
+  "signals": 1,
+  "disclosure_groups": 65,
   "skipped_stocks": 19,
   "note": "两次原始抓取稳定；异常证券已隔离，不代表全市场已完成发布。"
 }
