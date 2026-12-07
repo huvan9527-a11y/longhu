@@ -1,2 +1,2 @@
 ﻿date,code,name,trade_id,disclosure_reason,disclosure_window,institution_buy_rows,institution_buy_sum,institution_sell_within_buy_rows,qualifying_amount,gain_pct,qualifies,reason
-2026-12-04,600895,张江高科,100459125,非S证券连续三个交易日内收盘价格涨幅偏离值累计达到20%的证券,multi_day,1,277901851.38,,277901851.38,0.1001399999999999,True,institution_buy_sum_gt20m
+2026-12-07,603151,邦基科技,100459905,有价格涨跌幅限制的日价格振幅达到15%的前五只证券,one_day,1,23815378.77,,23815378.77,0.09050800000000003,True,institution_buy_sum_gt20m

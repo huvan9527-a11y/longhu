@@ -1,20 +1,18 @@
 ﻿date,code,name,reason,stage
-2026-12-04,000892,ST欢瑞,ST security excluded,scope
-2026-12-04,002528,*ST英飞,ST security excluded,scope
-2026-12-04,002667,*ST威领,ST security excluded,scope
-2026-12-04,300044,*ST赛为,code_outside_scope,scope
-2026-12-04,300324,旋极信息,code_outside_scope,scope
-2026-12-04,300366,创意信息,code_outside_scope,scope
-2026-12-04,300520,科大国创,code_outside_scope,scope
-2026-12-04,300530,领湃科技,code_outside_scope,scope
-2026-12-04,300541,先进数通,code_outside_scope,scope
-2026-12-04,300641,正丹股份,code_outside_scope,scope
-2026-12-04,300721,怡达股份,code_outside_scope,scope
-2026-12-04,300963,中洲特材,code_outside_scope,scope
-2026-12-04,301313,凡拓数创,code_outside_scope,scope
-2026-12-04,920067,华晟智能,code_outside_scope,scope
-2026-12-04,920092,汉鑫科技,code_outside_scope,scope
-2026-12-04,920157,宇特光电,code_outside_scope,scope
-2026-12-04,920267,鑫汇科,code_outside_scope,scope
-2026-12-04,920319,天广实,code_outside_scope,scope
-2026-12-04,920564,天润科技,code_outside_scope,scope
+2026-12-07,300044,*ST赛为,code_outside_scope,scope
+2026-12-07,300050,世纪鼎利,code_outside_scope,scope
+2026-12-07,300310,宜通世纪,code_outside_scope,scope
+2026-12-07,300366,创意信息,code_outside_scope,scope
+2026-12-07,300530,领湃科技,code_outside_scope,scope
+2026-12-07,300741,华宝股份,code_outside_scope,scope
+2026-12-07,300946,恒而达,code_outside_scope,scope
+2026-12-07,301061,匠心家居,code_outside_scope,scope
+2026-12-07,301209,联合化学,code_outside_scope,scope
+2026-12-07,301311,昆船智能,code_outside_scope,scope
+2026-12-07,600053,*ST九鼎,ST security excluded,scope
+2026-12-07,600180,*ST瑞茂,ST security excluded,scope
+2026-12-07,603359,*ST东珠,ST security excluded,scope
+2026-12-07,603377,ST东时,ST security excluded,scope
+2026-12-07,920092,汉鑫科技,code_outside_scope,scope
+2026-12-07,920196,南方乳业,code_outside_scope,scope
+2026-12-07,920309,菊乐股份,code_outside_scope,scope
