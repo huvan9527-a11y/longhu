@@ -53,4 +53,5 @@
 2026-12-03,2026-12-04,688826,cash_below_minimum_order,,,,False,,
 2026-12-03,2026-12-04,688027,cash_below_minimum_order,,,,False,,
 2026-12-03,2026-12-04,600356,filled_daily_bar_proxy,154760.611480686,50808.3701125,0.32830298114220646,False,,
-2026-12-04,,600895,no_next_session_in_window,,,,,,
+2026-12-04,2026-12-07,600895,filled_daily_bar_proxy,148776.46941328602,48856.12731999999,0.3283861185352006,False,,
+2026-12-07,,603151,no_next_session_in_window,,,,,,
