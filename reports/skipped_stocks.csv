@@ -1,20 +1,16 @@
 ﻿date,code,name,reason,stage
-2026-12-08,000826,*ST启环,ST security excluded,scope
-2026-12-08,300324,旋极信息,code_outside_scope,scope
-2026-12-08,300338,*ST开元,code_outside_scope,scope
-2026-12-08,300695,兆丰股份,code_outside_scope,scope
-2026-12-08,300696,爱乐达,code_outside_scope,scope
-2026-12-08,300741,华宝股份,code_outside_scope,scope
-2026-12-08,300809,华辰装备,code_outside_scope,scope
-2026-12-08,300991,创益通,code_outside_scope,scope
-2026-12-08,301062,上海艾录,code_outside_scope,scope
-2026-12-08,301313,凡拓数创,code_outside_scope,scope
-2026-12-08,301661,猎奇智能,code_outside_scope,scope
-2026-12-08,600180,*ST瑞茂,ST security excluded,scope
-2026-12-08,600537,*ST亿晶,ST security excluded,scope
-2026-12-08,603359,*ST东珠,ST security excluded,scope
-2026-12-08,603828,*ST利达,ST security excluded,scope
-2026-12-08,920023,*ST田野,code_outside_scope,scope
-2026-12-08,920092,汉鑫科技,code_outside_scope,scope
-2026-12-08,920196,南方乳业,code_outside_scope,scope
-2026-12-08,920309,菊乐股份,code_outside_scope,scope
+2026-12-09,000826,*ST启环,ST security excluded,scope
+2026-12-09,000838,*ST发展,ST security excluded,scope
+2026-12-09,200056,*ST皇庭B,code_outside_scope,scope
+2026-12-09,300215,电科院,code_outside_scope,scope
+2026-12-09,300338,*ST开元,code_outside_scope,scope
+2026-12-09,300386,飞天诚信,code_outside_scope,scope
+2026-12-09,300695,兆丰股份,code_outside_scope,scope
+2026-12-09,301252,同星科技,code_outside_scope,scope
+2026-12-09,600180,*ST瑞茂,ST security excluded,scope
+2026-12-09,600537,*ST亿晶,ST security excluded,scope
+2026-12-09,603377,ST东时,ST security excluded,scope
+2026-12-09,603778,ST国晟,ST security excluded,scope
+2026-12-09,920023,*ST田野,code_outside_scope,scope
+2026-12-09,920196,南方乳业,code_outside_scope,scope
+2026-12-09,920309,菊乐股份,code_outside_scope,scope
