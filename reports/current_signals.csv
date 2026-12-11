@@ -1,3 +1,5 @@
 ﻿date,code,name,trade_id,disclosure_reason,disclosure_window,institution_buy_rows,institution_buy_sum,institution_sell_within_buy_rows,qualifying_amount,gain_pct,qualifies,reason
-2026-12-09,600802,福建水泥,100461608,有价格涨跌幅限制的日换手率达到20%的前五只证券,one_day,1,82268052.18,,82268052.18,0.06584400000000001,True,institution_buy_sum_gt20m
-2026-12-09,688698,伟创电气,100461610,有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券,one_day,1,48400934.95,,48400934.95,0.19999999999999996,True,institution_buy_sum_gt20m
+2026-12-10,603027,千禾味业,100462449,有价格涨跌幅限制的日收盘价格涨幅偏离值达到7%的前五只证券,one_day,1,47006699.01,,47006699.01,0.10057500000000008,True,institution_buy_sum_gt20m
+2026-12-10,603402,陕西旅游,100462447,有价格涨跌幅限制的日换手率达到20%的前五只证券,one_day,2,31382525.939999998,,31382525.939999998,0.0993440000000001,True,institution_buy_sum_gt20m
+2026-12-10,688203,海正生材,100462365,有价格涨跌幅限制的连续3个交易日内收盘价格涨幅偏离值累计达到30%的证券,multi_day,2,115179377.49,,115179377.49,0.20023100000000005,True,institution_buy_sum_gt20m
+2026-12-10,688785,恒运昌,100462366,有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券,one_day,1,46809405.75,,46809405.75,0.15887399999999996,True,institution_buy_sum_gt20m
