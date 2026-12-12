@@ -1,18 +1,20 @@
 ﻿date,code,name,reason,stage
-2026-12-10,000826,*ST启环,ST security excluded,scope
-2026-12-10,000838,*ST发展,ST security excluded,scope
-2026-12-10,002630,*ST华西,ST security excluded,scope
-2026-12-10,300044,*ST赛为,code_outside_scope,scope
-2026-12-10,300123,ST亚光,code_outside_scope,scope
-2026-12-10,300859,西域旅游,code_outside_scope,scope
-2026-12-10,301583,托伦斯,code_outside_scope,scope
-2026-12-10,600180,*ST瑞茂,ST security excluded,scope
-2026-12-10,600537,*ST亿晶,ST security excluded,scope
-2026-12-10,603359,*ST东珠,ST security excluded,scope
-2026-12-10,603778,ST国晟,ST security excluded,scope
-2026-12-10,688066,*ST航图,ST security excluded,scope
-2026-12-10,920092,汉鑫科技,code_outside_scope,scope
-2026-12-10,920196,南方乳业,code_outside_scope,scope
-2026-12-10,920298,腾信精密,code_outside_scope,scope
-2026-12-10,920309,菊乐股份,code_outside_scope,scope
-2026-12-10,920670,数字人,code_outside_scope,scope
+2026-12-11,000826,*ST启环,ST security excluded,scope
+2026-12-11,300047,天源迪科,code_outside_scope,scope
+2026-12-11,300313,天山生物,code_outside_scope,scope
+2026-12-11,300324,旋极信息,code_outside_scope,scope
+2026-12-11,300338,*ST开元,code_outside_scope,scope
+2026-12-11,300577,开润股份,code_outside_scope,scope
+2026-12-11,300766,每日互动,code_outside_scope,scope
+2026-12-11,301287,康力源,code_outside_scope,scope
+2026-12-11,301583,托伦斯,code_outside_scope,scope
+2026-12-11,600180,*ST瑞茂,ST security excluded,scope
+2026-12-11,600537,*ST亿晶,ST security excluded,scope
+2026-12-11,600818,ST中路,ST security excluded,scope
+2026-12-11,603359,*ST东珠,ST security excluded,scope
+2026-12-11,603778,ST国晟,ST security excluded,scope
+2026-12-11,688066,*ST航图,ST security excluded,scope
+2026-12-11,920092,汉鑫科技,code_outside_scope,scope
+2026-12-11,920196,南方乳业,code_outside_scope,scope
+2026-12-11,920298,腾信精密,code_outside_scope,scope
+2026-12-11,920309,菊乐股份,code_outside_scope,scope
