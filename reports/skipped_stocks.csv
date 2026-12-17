@@ -1,22 +1,26 @@
 ﻿date,code,name,reason,stage
-2026-12-16,002217,ST合力泰,ST security excluded,scope
-2026-12-16,002547,*ST春兴,ST security excluded,scope
-2026-12-16,300027,ST华谊,code_outside_scope,scope
-2026-12-16,300152,*ST动力,code_outside_scope,scope
-2026-12-16,300508,维宏股份,code_outside_scope,scope
-2026-12-16,300608,思特奇,code_outside_scope,scope
-2026-12-16,300949,奥雅股份,code_outside_scope,scope
-2026-12-16,301287,康力源,code_outside_scope,scope
-2026-12-16,301313,凡拓数创,code_outside_scope,scope
-2026-12-16,301391,卡莱特,code_outside_scope,scope
-2026-12-16,301513,尚水智能,code_outside_scope,scope
-2026-12-16,301583,托伦斯,code_outside_scope,scope
-2026-12-16,301661,猎奇智能,code_outside_scope,scope
-2026-12-16,600537,*ST亿晶,ST security excluded,scope
-2026-12-16,603778,ST国晟,ST security excluded,scope
-2026-12-16,603843,*ST正平,ST security excluded,scope
-2026-12-16,688130,*ST晶华,ST security excluded,scope
-2026-12-16,920023,*ST田野,code_outside_scope,scope
-2026-12-16,920092,汉鑫科技,code_outside_scope,scope
-2026-12-16,920113,邦泽创科,code_outside_scope,scope
-2026-12-16,920309,菊乐股份,code_outside_scope,scope
+2026-12-17,000078,ST海王,ST security excluded,scope
+2026-12-17,000838,*ST发展,ST security excluded,scope
+2026-12-17,002323,*ST雅博,ST security excluded,scope
+2026-12-17,002501,*ST利源,ST security excluded,scope
+2026-12-17,002514,*ST宝馨,ST security excluded,scope
+2026-12-17,002630,*ST华西,ST security excluded,scope
+2026-12-17,300068,ST南都,code_outside_scope,scope
+2026-12-17,300472,ST新元,code_outside_scope,scope
+2026-12-17,300608,思特奇,code_outside_scope,scope
+2026-12-17,300638,广和通,code_outside_scope,scope
+2026-12-17,301210,金杨精密,code_outside_scope,scope
+2026-12-17,301287,康力源,code_outside_scope,scope
+2026-12-17,301313,凡拓数创,code_outside_scope,scope
+2026-12-17,301575,艾芬达,code_outside_scope,scope
+2026-12-17,301602,超研股份,code_outside_scope,scope
+2026-12-17,301661,猎奇智能,code_outside_scope,scope
+2026-12-17,301689,电科思仪,code_outside_scope,scope
+2026-12-17,600302,ST标准,ST security excluded,scope
+2026-12-17,600491,ST龙元,ST security excluded,scope
+2026-12-17,600537,*ST亿晶,ST security excluded,scope
+2026-12-17,603718,*ST海利,ST security excluded,scope
+2026-12-17,688130,*ST晶华,ST security excluded,scope
+2026-12-17,920023,*ST田野,code_outside_scope,scope
+2026-12-17,920309,菊乐股份,code_outside_scope,scope
+2026-12-17,920876,慧为智能,code_outside_scope,scope
