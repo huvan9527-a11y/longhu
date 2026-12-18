@@ -139,6 +139,12 @@
         "phase": "update",
         "digest": "11bb11853f3868a35e5ea7d9834b2c077142f281e727c621d3c966970e09bfda",
         "delivery": "not_configured"
+      },
+      {
+        "at": "2026-12-18T23:36:05.886131+08:00",
+        "phase": "initial",
+        "digest": "11bb11853f3868a35e5ea7d9834b2c077142f281e727c621d3c966970e09bfda",
+        "delivery": "not_configured"
       }
     ]
   }
