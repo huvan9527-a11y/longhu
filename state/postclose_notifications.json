@@ -130,5 +130,16 @@
         "delivery": "not_configured"
       }
     ]
+  },
+  "2026-12-18": {
+    "accepted": [],
+    "attempts": [
+      {
+        "at": "2026-12-18T23:24:27.671430+08:00",
+        "phase": "update",
+        "digest": "11bb11853f3868a35e5ea7d9834b2c077142f281e727c621d3c966970e09bfda",
+        "delivery": "not_configured"
+      }
+    ]
   }
 }
