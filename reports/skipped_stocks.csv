@@ -1,30 +1,23 @@
 ﻿date,code,name,reason,stage
-2026-12-18,000078,ST海王,ST security excluded,scope
-2026-12-18,000826,*ST启环,ST security excluded,scope
-2026-12-18,002501,*ST利源,ST security excluded,scope
-2026-12-18,002514,*ST宝馨,ST security excluded,scope
-2026-12-18,002630,*ST华西,ST security excluded,scope
-2026-12-18,300044,*ST赛为,code_outside_scope,scope
-2026-12-18,300056,中创环保,code_outside_scope,scope
-2026-12-18,300078,思创智联,code_outside_scope,scope
-2026-12-18,300081,ST恒信,code_outside_scope,scope
-2026-12-18,300086,康芝药业,code_outside_scope,scope
-2026-12-18,300338,*ST开元,code_outside_scope,scope
-2026-12-18,300427,红相股份,code_outside_scope,scope
-2026-12-18,300518,新迅达,code_outside_scope,scope
-2026-12-18,300608,思特奇,code_outside_scope,scope
-2026-12-18,300949,奥雅股份,code_outside_scope,scope
-2026-12-18,301030,*ST仕净,code_outside_scope,scope
-2026-12-18,301210,金杨精密,code_outside_scope,scope
-2026-12-18,301287,康力源,code_outside_scope,scope
-2026-12-18,301661,猎奇智能,code_outside_scope,scope
-2026-12-18,301689,电科思仪,code_outside_scope,scope
-2026-12-18,600491,ST龙元,ST security excluded,scope
-2026-12-18,600537,*ST亿晶,ST security excluded,scope
-2026-12-18,603778,ST国晟,ST security excluded,scope
-2026-12-18,603825,ST华扬,ST security excluded,scope
-2026-12-18,688130,*ST晶华,ST security excluded,scope
-2026-12-18,920268,百迈科,code_outside_scope,scope
-2026-12-18,920309,菊乐股份,code_outside_scope,scope
-2026-12-18,920575,*ST康乐,code_outside_scope,scope
-2026-12-18,920876,慧为智能,code_outside_scope,scope
+2026-12-21,000826,*ST启环,ST security excluded,scope
+2026-12-21,002024,ST易购,ST security excluded,scope
+2026-12-21,002306,ST云网,ST security excluded,scope
+2026-12-21,002501,*ST利源,ST security excluded,scope
+2026-12-21,002856,*ST美芝,ST security excluded,scope
+2026-12-21,300044,*ST赛为,code_outside_scope,scope
+2026-12-21,300229,拓尔思,code_outside_scope,scope
+2026-12-21,300473,德尔股份,code_outside_scope,scope
+2026-12-21,300674,宇信科技,code_outside_scope,scope
+2026-12-21,301047,义翘神州,code_outside_scope,scope
+2026-12-21,301080,百普赛斯,code_outside_scope,scope
+2026-12-21,301259,艾布鲁,code_outside_scope,scope
+2026-12-21,301287,康力源,code_outside_scope,scope
+2026-12-21,301520,万邦医药,code_outside_scope,scope
+2026-12-21,301661,猎奇智能,code_outside_scope,scope
+2026-12-21,301689,电科思仪,code_outside_scope,scope
+2026-12-21,600537,*ST亿晶,ST security excluded,scope
+2026-12-21,688130,*ST晶华,ST security excluded,scope
+2026-12-21,920097,泓毅股份,code_outside_scope,scope
+2026-12-21,920575,*ST康乐,code_outside_scope,scope
+2026-12-21,920953,国子软件,code_outside_scope,scope
+2026-12-21,920976,视声智能,code_outside_scope,scope
