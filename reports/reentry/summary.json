@@ -1,7 +1,7 @@
 {
   "start": "2026-10-08",
-  "end": "2026-12-22",
-  "sessions": 54,
+  "end": "2026-12-23",
+  "sessions": 55,
   "signals": 67,
   "entries": 42,
   "closed_trades": 42,
@@ -11,7 +11,7 @@
   "win_rate": 0.40476190476190477,
   "mean_trade_return": -0.019707044573874108,
   "profit_factor": 0.4651604424680403,
-  "average_exposure": 0.3460883000570148,
+  "average_exposure": 0.3397957855105236,
   "final_equity": 153651.50904517312,
   "corporate_action_trades": 0,
   "partial_profit_trades": 4,
