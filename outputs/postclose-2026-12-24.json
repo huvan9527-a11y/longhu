@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-24",
+  "kind": "longhu",
+  "status": "provisional",
+  "count": 1,
+  "candidates": [
+    {
+      "date": "2026-12-24",
+      "code": "688433",
+      "name": "华曙高科",
+      "trade_id": "100470970",
+      "disclosure_reason": "有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券",
+      "disclosure_window": "one_day",
+      "institution_buy_rows": "1",
+      "institution_buy_sum": "24666041.58",
+      "institution_sell_within_buy_rows": "",
+      "qualifying_amount": "24666041.58",
+      "gain_pct": "0.17682799999999999",
+      "qualifies": "True",
+      "reason": "institution_buy_sum_gt20m"
+    }
+  ],
+  "note": "两次原始抓取稳定；异常证券已隔离，不代表全市场已完成发布。；当前披露内初筛，不代表全市场披露完成。",
+  "checked_at": "2026-12-24T23:58:05.889382+08:00",
+  "target_first_report": "17:00",
+  "phase": "update"
+}
