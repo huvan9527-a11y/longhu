@@ -1,1 +1,2 @@
-﻿date,code,qualifying_amount
+﻿date,code,name,trade_id,disclosure_reason,disclosure_window,institution_buy_rows,institution_buy_sum,institution_sell_within_buy_rows,qualifying_amount,gain_pct,qualifies,reason
+2026-12-28,688257,新锐股份,100472737,有价格涨跌幅限制的日收盘价格涨幅达到15%的前五只证券,one_day,1,46217493.76,,46217493.76,0.1558299999999999,True,institution_buy_sum_gt20m

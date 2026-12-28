@@ -1,25 +1,24 @@
 ﻿date,code,name,reason,stage
-2026-12-25,000078,ST海王,ST security excluded,scope
-2026-12-25,000838,*ST发展,ST security excluded,scope
-2026-12-25,002193,ST如意,ST security excluded,scope
-2026-12-25,002514,*ST宝馨,ST security excluded,scope
-2026-12-25,002630,*ST华西,ST security excluded,scope
-2026-12-25,200020,深华发B,code_outside_scope,scope
-2026-12-25,200488,ST晨鸣B,code_outside_scope,scope
-2026-12-25,300044,*ST赛为,code_outside_scope,scope
-2026-12-25,300056,中创环保,code_outside_scope,scope
-2026-12-25,300066,三川智慧,code_outside_scope,scope
-2026-12-25,300338,*ST开元,code_outside_scope,scope
-2026-12-25,300340,科恒股份,code_outside_scope,scope
-2026-12-25,301513,尚水智能,code_outside_scope,scope
-2026-12-25,301611,珂玛科技,code_outside_scope,scope
-2026-12-25,600169,ST太重,ST security excluded,scope
-2026-12-25,600265,*ST景谷,ST security excluded,scope
-2026-12-25,600439,ST瑞贝卡,ST security excluded,scope
-2026-12-25,600734,*ST实达,ST security excluded,scope
-2026-12-25,688033,*ST天宜,ST security excluded,scope
-2026-12-25,688066,*ST航图,ST security excluded,scope
-2026-12-25,920097,泓毅股份,code_outside_scope,scope
-2026-12-25,920309,菊乐股份,code_outside_scope,scope
-2026-12-25,920906,舜宇精工,code_outside_scope,scope
-2026-12-25,601500,通用股份,Missing or unexpected disclosure reasons: sell,seats
+2026-12-28,000078,ST海王,ST security excluded,scope
+2026-12-28,000892,ST欢瑞,ST security excluded,scope
+2026-12-28,002306,ST云网,ST security excluded,scope
+2026-12-28,002501,*ST利源,ST security excluded,scope
+2026-12-28,002650,ST加加,ST security excluded,scope
+2026-12-28,200029,深深房B,code_outside_scope,scope
+2026-12-28,200488,ST晨鸣B,code_outside_scope,scope
+2026-12-28,300044,*ST赛为,code_outside_scope,scope
+2026-12-28,300340,科恒股份,code_outside_scope,scope
+2026-12-28,300368,汇金股份,code_outside_scope,scope
+2026-12-28,300488,恒锋工具,code_outside_scope,scope
+2026-12-28,301053,远信工业,code_outside_scope,scope
+2026-12-28,301190,善水科技,code_outside_scope,scope
+2026-12-28,301513,尚水智能,code_outside_scope,scope
+2026-12-28,301560,众捷股份,code_outside_scope,scope
+2026-12-28,600370,*ST三房,ST security excluded,scope
+2026-12-28,600491,ST龙元,ST security excluded,scope
+2026-12-28,600734,*ST实达,ST security excluded,scope
+2026-12-28,603843,*ST正平,ST security excluded,scope
+2026-12-28,688066,*ST航图,ST security excluded,scope
+2026-12-28,688130,*ST晶华,ST security excluded,scope
+2026-12-28,920974,凯大催化,code_outside_scope,scope
+2026-12-28,600135,乐凯胶片,Missing or unexpected disclosure reasons: sell,seats
