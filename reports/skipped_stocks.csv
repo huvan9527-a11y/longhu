@@ -1,24 +1,27 @@
 ﻿date,code,name,reason,stage
-2026-12-28,000078,ST海王,ST security excluded,scope
-2026-12-28,000892,ST欢瑞,ST security excluded,scope
-2026-12-28,002306,ST云网,ST security excluded,scope
-2026-12-28,002501,*ST利源,ST security excluded,scope
-2026-12-28,002650,ST加加,ST security excluded,scope
-2026-12-28,200029,深深房B,code_outside_scope,scope
-2026-12-28,200488,ST晨鸣B,code_outside_scope,scope
-2026-12-28,300044,*ST赛为,code_outside_scope,scope
-2026-12-28,300340,科恒股份,code_outside_scope,scope
-2026-12-28,300368,汇金股份,code_outside_scope,scope
-2026-12-28,300488,恒锋工具,code_outside_scope,scope
-2026-12-28,301053,远信工业,code_outside_scope,scope
-2026-12-28,301190,善水科技,code_outside_scope,scope
-2026-12-28,301513,尚水智能,code_outside_scope,scope
-2026-12-28,301560,众捷股份,code_outside_scope,scope
-2026-12-28,600370,*ST三房,ST security excluded,scope
-2026-12-28,600491,ST龙元,ST security excluded,scope
-2026-12-28,600734,*ST实达,ST security excluded,scope
-2026-12-28,603843,*ST正平,ST security excluded,scope
-2026-12-28,688066,*ST航图,ST security excluded,scope
-2026-12-28,688130,*ST晶华,ST security excluded,scope
-2026-12-28,920974,凯大催化,code_outside_scope,scope
-2026-12-28,600135,乐凯胶片,Missing or unexpected disclosure reasons: sell,seats
+2026-12-29,000610,*ST西旅,ST security excluded,scope
+2026-12-29,000677,ST海龙,ST security excluded,scope
+2026-12-29,000903,ST云动,ST security excluded,scope
+2026-12-29,200012,南玻B,code_outside_scope,scope
+2026-12-29,200029,深深房B,code_outside_scope,scope
+2026-12-29,300044,*ST赛为,code_outside_scope,scope
+2026-12-29,300386,飞天诚信,code_outside_scope,scope
+2026-12-29,300521,爱司凯,code_outside_scope,scope
+2026-12-29,300663,ST科蓝,code_outside_scope,scope
+2026-12-29,300779,惠城环保,code_outside_scope,scope
+2026-12-29,300996,普联软件,code_outside_scope,scope
+2026-12-29,301288,清研环境,code_outside_scope,scope
+2026-12-29,301560,众捷股份,code_outside_scope,scope
+2026-12-29,600053,*ST九鼎,ST security excluded,scope
+2026-12-29,600187,*ST国中,ST security excluded,scope
+2026-12-29,600363,ST联光,ST security excluded,scope
+2026-12-29,600491,ST龙元,ST security excluded,scope
+2026-12-29,600537,*ST亿晶,ST security excluded,scope
+2026-12-29,600734,*ST实达,ST security excluded,scope
+2026-12-29,600735,ST新华锦,ST security excluded,scope
+2026-12-29,600807,ST高发,ST security excluded,scope
+2026-12-29,603398,ST沐邦,ST security excluded,scope
+2026-12-29,603778,ST国晟,ST security excluded,scope
+2026-12-29,688066,*ST航图,ST security excluded,scope
+2026-12-29,920171,志晟信息,code_outside_scope,scope
+2026-12-29,920974,凯大催化,code_outside_scope,scope
