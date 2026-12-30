@@ -1,27 +1,29 @@
 ﻿date,code,name,reason,stage
-2026-12-29,000610,*ST西旅,ST security excluded,scope
-2026-12-29,000677,ST海龙,ST security excluded,scope
-2026-12-29,000903,ST云动,ST security excluded,scope
-2026-12-29,200012,南玻B,code_outside_scope,scope
-2026-12-29,200029,深深房B,code_outside_scope,scope
-2026-12-29,300044,*ST赛为,code_outside_scope,scope
-2026-12-29,300386,飞天诚信,code_outside_scope,scope
-2026-12-29,300521,爱司凯,code_outside_scope,scope
-2026-12-29,300663,ST科蓝,code_outside_scope,scope
-2026-12-29,300779,惠城环保,code_outside_scope,scope
-2026-12-29,300996,普联软件,code_outside_scope,scope
-2026-12-29,301288,清研环境,code_outside_scope,scope
-2026-12-29,301560,众捷股份,code_outside_scope,scope
-2026-12-29,600053,*ST九鼎,ST security excluded,scope
-2026-12-29,600187,*ST国中,ST security excluded,scope
-2026-12-29,600363,ST联光,ST security excluded,scope
-2026-12-29,600491,ST龙元,ST security excluded,scope
-2026-12-29,600537,*ST亿晶,ST security excluded,scope
-2026-12-29,600734,*ST实达,ST security excluded,scope
-2026-12-29,600735,ST新华锦,ST security excluded,scope
-2026-12-29,600807,ST高发,ST security excluded,scope
-2026-12-29,603398,ST沐邦,ST security excluded,scope
-2026-12-29,603778,ST国晟,ST security excluded,scope
-2026-12-29,688066,*ST航图,ST security excluded,scope
-2026-12-29,920171,志晟信息,code_outside_scope,scope
-2026-12-29,920974,凯大催化,code_outside_scope,scope
+2026-12-30,000838,*ST发展,ST security excluded,scope
+2026-12-30,002306,ST云网,ST security excluded,scope
+2026-12-30,002514,*ST宝馨,ST security excluded,scope
+2026-12-30,002528,*ST英飞,ST security excluded,scope
+2026-12-30,002630,*ST华西,ST security excluded,scope
+2026-12-30,200026,飞亚达B,code_outside_scope,scope
+2026-12-30,200029,深深房B,code_outside_scope,scope
+2026-12-30,200488,ST晨鸣B,code_outside_scope,scope
+2026-12-30,300027,ST华谊,code_outside_scope,scope
+2026-12-30,300044,*ST赛为,code_outside_scope,scope
+2026-12-30,300374,中铁装配,code_outside_scope,scope
+2026-12-30,300430,*ST益通,code_outside_scope,scope
+2026-12-30,300779,惠城环保,code_outside_scope,scope
+2026-12-30,301030,*ST仕净,code_outside_scope,scope
+2026-12-30,301053,远信工业,code_outside_scope,scope
+2026-12-30,301292,海科新源,code_outside_scope,scope
+2026-12-30,301513,尚水智能,code_outside_scope,scope
+2026-12-30,301639,优邦科技,code_outside_scope,scope
+2026-12-30,600187,*ST国中,ST security excluded,scope
+2026-12-30,600337,ST美克,ST security excluded,scope
+2026-12-30,600491,ST龙元,ST security excluded,scope
+2026-12-30,600537,*ST亿晶,ST security excluded,scope
+2026-12-30,600678,ST金顶,ST security excluded,scope
+2026-12-30,603429,*ST集友,ST security excluded,scope
+2026-12-30,688066,*ST航图,ST security excluded,scope
+2026-12-30,688130,*ST晶华,ST security excluded,scope
+2026-12-30,900945,海控B股,code_outside_scope,scope
+2026-12-30,920575,*ST康乐,code_outside_scope,scope
